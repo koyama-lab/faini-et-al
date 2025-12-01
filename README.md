@@ -1,4 +1,4 @@
-# Supplementary material for Faini et al
+# Example data and code associated with the CLOK paper
 
 This repository contains example data and code associated with the CLOK paper (https://www.researchsquare.com/article/rs-7039578/v1). Other resources related to the paper are also available in https://github.com/del-bene-lab/Halotag-CLOK. 
 
