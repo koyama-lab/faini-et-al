@@ -1,6 +1,6 @@
 # Example data and code associated with the CLOK paper
 
-This repository contains example data and code associated with the CLOK paper (https://www.researchsquare.com/article/rs-7039578/v1). Other resources related to the paper are also available in https://github.com/del-bene-lab/Halotag-CLOK. 
+This repository contains example data and code associated with [the CLOK paper](https://www.researchsquare.com/article/rs-7039578/v1). Other resources related to the paper are also available from the Del Bene lab (https://github.com/del-bene-lab/Halotag-CLOK). 
 
  The local content includes:
 - A demonstration Jupyter notebook showing how to run the analysis on example datasets.
@@ -9,7 +9,7 @@ This repository contains example data and code associated with the CLOK paper (h
 In particular, the Jupyter notebook provides a complete walkthrough of the volumetric analysis pipeline used in the CLOK study to normalize, register, and perform age-group categorization. It covers:
 - Loading .nii image volumes using nibabel
 - Basic preprocessing and visualization
-- Registering example images to a reference volume using the greedy registration tool
+- Registering example images to a reference volume using [the greedy registration tool](https://github.com/pyushkevich/greedy)
 - Applying transforms and inspecting alignment
 - Determining the age group of interest based on the ratio of the first and the second dyes (ROI-based approach)
   
