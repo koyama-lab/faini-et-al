@@ -1,6 +1,6 @@
 # Example data and code associated with the CLOK paper
 
-This repository contains example data and code associated with [the CLOK paper](https://www.researchsquare.com/article/rs-7039578/v1). Other resources related to the paper are also available from the Del Bene lab (https://github.com/del-bene-lab/Halotag-CLOK). 
+This repository contains example data and code associated with [the CLOK paper](https://www.researchsquare.com/article/rs-7039578/v1). Other resources related to the paper are also available from the Del Bene lab ([https://github.com/del-bene-lab/Halotag-CLOK](https://github.com/del-bene-lab/CLOK_Faini-et-al)). 
 
  The local content includes:
 - A demonstration Jupyter notebook showing how to run the analysis on example datasets.
